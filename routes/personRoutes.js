@@ -74,7 +74,7 @@ router.delete('/:id', async (req, res) => {
     try{
         const personId = req.params.id;
 
-        const response = await Person.findByIdAndDelete(personId);
+        const response = await Person.findByIdAndDelete(personId); 
 
         if(!response) {
             return res.status(404).json({error: 'Person not found'})
